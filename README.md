@@ -1,8 +1,8 @@
-## Hi there 👋
+I work with enterprise AI and open source at Red Hat.
 
-Principal AI Specialist Solution Architect, Latin America | Cloud ☁️ Services @ [**Red Hat**](https://www.redhat.com/en).
-
-I've been 🎓 teaching Cloud, DevOps and Automatino since 2019 at [**FIAP**](https://www.fiap.com.br/mba/) for post-graduate courses. Feel free to check my repos for some codes and lectures.
+- **Focus:** LLM inference, model serving, agents and RAG
+- **Research:** AI and deep learning (PhD student, UNESP)
+- **Here:** code, notebooks and workshop materials
 
 ![](https://img.shields.io/badge/-redhat-c14438?style=flat-square&logo=red-hat&logoColor=white)
 ![](https://img.shields.io/badge/-openshift-c14438?style=flat-square&logo=red-hat-open-shift&logoColor=white)
@@ -13,7 +13,7 @@ I've been 🎓 teaching Cloud, DevOps and Automatino since 2019 at [**FIAP**](ht
 
 <div style="display: inline_block"><br>
   <img align="center" alt="WRosalem-RH" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redhat/redhat-original.svg">
-  <img align="center" alt="WRosalem-AWS" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg">
+  <img align="center" alt="WRosalem-AWS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original.svg">
   <img align="center" alt="WRosalem-Azure" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/azure/azure-original.svg">
   <img align="center" alt="WRosalem-GCP" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/googlecloud/googlecloud-original.svg">
   <img align="center" alt="WRosalem-Ansible" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/ansible/ansible-original.svg">
